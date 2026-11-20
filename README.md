@@ -1,124 +1,59 @@
 <div align="center">
 
-# Derek Farley
+# Hola, soy Derek Farley 👋
 
-Desarrollador full-stack — construyo software real, no solo ejercicios.
+**Estudiante de Informática Empresarial · UCR Sede del Caribe · Costa Rica**
 
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+Construyo software que la gente usa de verdad: sistemas web, juegos y herramientas de estudio.
+
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![Blade](https://img.shields.io/badge/Blade-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
 </div>
 
-## Quién soy
-
-Estudiante de ingeniería de software construyendo proyectos reales en
-paralelo a la carrera: una aplicación de finanzas personales en
-producción, sitios web para clientes reales y varios proyectos
-académicos en equipo. Aprendo escribiendo software que otras personas
-usan, no solo siguiendo tutoriales.
-
-Trabajo principalmente en el ecosistema de **TypeScript/Next.js** para
-proyectos web, y en **Java** para aplicaciones de escritorio y
-fundamentos de diseño orientado a objetos. También he desarrollado
-sitios para clientes reales con **PHP/Laravel**.
-
-## Stack
-
-| Área | Tecnologías |
-|---|---|
-| Frontend | Next.js (App Router), React, TypeScript, Tailwind CSS, shadcn/ui |
-| Backend / datos | Server Actions, Supabase (Postgres), Zod, Laravel |
-| Lenguajes | TypeScript, Java, PHP |
-| Herramientas | Git, Docker, Vite, Vitest, ESLint |
-
-## Cómo trabajo
-
-- Prefiero organización simple y explícita sobre abstracciones
-  prematuras: capas por tipo de responsabilidad hasta que el tamaño del
-  proyecto realmente justifique dividir por feature.
-- En Next.js evito capas de API innecesarias — Server Actions
-  directamente donde tiene sentido, sin reinventar REST por costumbre.
-- En Java sigo MVC de forma consistente: separar modelo, vista y
-  controlador incluso en proyectos pequeños hace que crecer el código
-  no duela.
-- Los detalles de seguridad (comparación de contraseñas en tiempo
-  constante, sanitización de exports, límites de intentos de acceso)
-  no son un extra — van desde la primera versión.
+---
 
 ## Proyectos destacados
 
-### [Sobres · Finanzas Familiares](https://github.com/dreiklx/Finanzas-Familiares)
+| Proyecto | Qué es | Pruébalo |
+|---|---|---|
+| **[Centro de Estudio BD II](https://github.com/dreiklx/centro-estudio-bd2)** | Plataforma para estudiar Bases de Datos II: 44 temas, 275 preguntas y laboratorios de SQL y MongoDB que corrigen solos. | [Abrir](https://dreiklx.github.io/centro-estudio-bd2/) |
+| **[Servidor Nocturno](https://github.com/dreiklx/servidor-nocturno)** | Videojuego para estudiar Bases de Datos II: transacciones, concurrencia, recuperación y más, jugando. Funciona sin conexión. | [Jugar](https://dreiklx.github.io/servidor-nocturno/) |
+| **[Sobres · Finanzas Familiares](https://github.com/dreiklx/Finanzas-Familiares)** | App de ahorro compartido en “sobres”, con historial de quién movió qué. En uso real. | [Abrir](https://finanzas-familiares-puce.vercel.app) |
+| **[Marvel Vault](https://github.com/dreiklx/marvel-vault)** | Seguimiento de las cronologías del UCM y X-Men, con progreso, estadísticas, filtros y búsqueda. | [Abrir](https://marvel-vault.vercel.app) |
+| **[Invitaciones Digitales](https://github.com/dreiklx/invitaciones-digitales-catalogo)** | Catálogo de invitaciones digitales para bodas, quinceaños y cumpleaños. | [Abrir](https://invitaciones-digitales-catalogo.vercel.app) |
+| **[Five Doors Escape](https://github.com/dreiklx/five_doors_escape)** | Juego de terror en primera persona en Java: IA de animatrónicos por estados, cinemáticas y audio propio. | — |
+| **[Five Doors at Freddy's](https://github.com/dreiklx/five_doors_at_freddys)** | Juego de supervivencia en Java/Swing con un árbol binario de puertas distinto en cada partida. Proyecto de equipo. | — |
 
-App de finanzas personales para ahorro compartido, organizada en
-"sobres" con saldo y movimientos propios. Nace de un problema real: dos
-personas ahorrando juntas y por separado, sin cuenta bancaria conjunta
-ni hoja de cálculo que alguien olvida actualizar.
+## Trabajo académico
 
-- **Problema que resuelve:** llevar metas de ahorro individuales y
-  compartidas con trazabilidad de quién movió qué y por qué, sin la
-  fricción de un gestor de usuarios.
-- **Tecnologías:** Next.js 16, React 19, TypeScript, Supabase
-  (Postgres), Tailwind CSS v4, shadcn/ui sobre Base UI, Zod, Vitest.
-- **Estado:** en uso activo.
-- **Puntos fuertes:** autenticación por sesión firmada con throttling
-  anti fuerza bruta, validación de negocio real (un retiro nunca puede
-  dejar un sobre en negativo), exportación CSV con sanitización contra
-  inyección de fórmulas, manejo correcto de zona horaria en todas las
-  fechas mostradas al usuario, y pruebas automatizadas sobre la lógica
-  más sensible a errores silenciosos.
+- **[Supermercado Congo Loco](https://github.com/dreiklx/investigacion-aplicada-if0009)**: dos PWA (cliente y comercio) con Firebase. Investigación aplicada IF0009.
+- **[Proyecto de Álgebra Lineal](https://github.com/dreiklx/IF0012-Proyecto-Algebra-Lineal)**: proyecto final del curso IF0012, en Python.
+- **[Diario de Aprendizaje](https://github.com/dreiklx/diario-aprendizaje)**: diario del curso SR-0022, en PHP. [Ver sitio](https://diario-aprendizaje.vercel.app)
+- **[Hotel La Cricka de Martha](https://github.com/dreiklx/Hotel-La-Cricka-De-Martha_pg1)**: reservas hoteleras en Java/Swing con MVC.
+- **[Sistema de Inventario](https://github.com/dreiklx/Sistema-De-Inventario_pg2)**: inventario en Java/Swing con una lista enlazada genérica propia.
 
-### [Five Doors at Freddy's](https://github.com/dreiklx/five_doors_at_freddys)
+## Cómo trabajo
 
-Juego de terror y supervivencia en Java/Swing, inspirado en *Five
-Nights at Freddy's*, desarrollado en equipo como proyecto final de
-curso.
+- **Orden antes que atajos:** en Java separo modelo, vista y controlador aunque el proyecto sea pequeño.
+- **Seguridad desde la primera versión:** validación de datos, límites de intentos de acceso y permisos mínimos.
+- **Software para usar, no solo para entregar:** varios de mis proyectos los usan otras personas.
 
-- **Problema que resuelve:** proyecto académico centrado en modelado
-  de dominio, generación procedural de contenido y gestión de estado de
-  juego en tiempo real con una interfaz gráfica construida a mano.
-- **Tecnologías:** Java, Swing/AWT, `javax.sound.sampled`.
-- **Estado:** jugable de inicio a fin (menú, noches, cámaras,
-  inventario, victoria/derrota).
-- **Puntos fuertes:** cada partida genera un árbol binario de puertas
-  distinto (sin rutas fijas), reproductor de audio propio con más de 40
-  efectos y sonido ambiental aleatorio, y arquitectura MVC consistente
-  entre modelo, controladores y vistas.
-- Proyecto de equipo (4 personas) — ver el historial de commits del
-  repositorio para el detalle de autoría.
+## Tecnologías
 
-<details>
-<summary>Otros proyectos académicos</summary>
+| Lenguaje | Dónde lo uso |
+|---|---|
+| **PHP** + **Blade** | Sitios y sistemas web con Laravel |
+| **Java** | Aplicaciones de escritorio y juegos |
+| **JavaScript** + **HTML** | Páginas web, PWA y juegos en el navegador |
+| **Python** | Proyectos académicos y automatización |
 
-<br>
+<div align="center">
 
-- **[Hotel La Cricka de Martha](https://github.com/dreiklx/Hotel-La-Cricka-De-Martha_pg1)**
-  — sistema de reservas hoteleras en Java/Swing. Empezó con un único
-  controlador que mezclaba reservas, alimentación y reportes; lo
-  refactoricé en tres controladores separados por responsabilidad.
-- **[Sistema de Inventario](https://github.com/dreiklx/Sistema-De-Inventario_pg2)**
-  — CRUD de inventario en Java/Swing con una lista enlazada genérica
-  propia reutilizada entre controladores.
+📫 Encuéntrame en [github.com/dreiklx](https://github.com/dreiklx)
 
-</details>
-
-## Actualmente aprendiendo
-
-Profundizando en el ecosistema de Next.js App Router y Server
-Components, y explorando **Base UI** como alternativa a Radix dentro de
-shadcn/ui.
-
-## Objetivos
-
-Sumar experiencia profesional en desarrollo full-stack, idealmente en
-equipos donde pueda seguir aprendiendo buenas prácticas de arquitectura
-y seguridad aplicadas a proyectos reales.
-
-## Contacto
-
-[github.com/dreiklx](https://github.com/dreiklx)
+</div>
